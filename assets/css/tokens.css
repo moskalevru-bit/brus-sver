@@ -1,0 +1,100 @@
+@charset "UTF-8";
+/* ============================================================
+   СЕВЕР - дома из бруса. Токены темы.
+   Палитра: тёплый кремовый фон, тёмный ink, один акцент - медь.
+   Все размеры только из шкалы. Никаких случайных значений.
+   ============================================================ */
+
+:root {
+  /* --- Цвета --- */
+  --color-bg: #f5eee2;            /* тёплый кремовый фон */
+  --color-bg-deep: #ece1d0;       /* чередующиеся секции */
+  --color-surface: #fffaf2;       /* карточки */
+  --color-ink: #1f1a15;           /* основной текст, тёмные секции */
+  --color-ink-2: #2b241d;         /* тёмные поверхности, чуть светлее */
+  --color-ink-soft: #463c33;      /* второстепенный текст на светлом */
+  --color-ink-muted: #6b5d50;     /* подписи, контраст 4,9 к 1 */
+  --color-ink-on-dark: #f3ebdd;   /* текст на тёмном */
+  --color-ink-on-dark-soft: #c9bda9; /* второстепенный на тёмном */
+  --color-line: #dccfba;          /* тонкие линии */
+  --color-line-strong: #c2ae93;
+  --color-accent: #a3451d;        /* медь: главное действие */
+  --color-accent-hover: #8c3815;
+  --color-accent-text: #fff6ec;   /* текст на акценте */
+  --color-danger: #a3211b;
+  --color-focus: #1f4f8f;         /* заметный фокус на любом фоне */
+
+  /* брендовые цвета мессенджеров (только для их кнопок) */
+  --brand-max: #4a6cff;
+  --brand-max-2: #8f4dff;
+  --brand-vk: #0077ff;
+  --brand-tg: #2aabee;
+  --brand-wa: #1faa54;
+  --brand-vb: #7261e8;
+
+  /* служебные имена под автопроверку контраста (навык design-system) */
+  --color-text: #1f1a15;
+  --color-text-muted: #463c33;
+  --color-text-subtle: #6b5d50;
+  /* --- Шрифты --- */
+  --font-display: "Prata", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --font-body: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", "Consolas", monospace;
+
+  /* --- Типографическая шкала (только clamp) --- */
+  --text-h1: clamp(2.5rem, 6.6vw, 5.4rem);
+  --text-h2: clamp(1.95rem, 4.2vw, 3.35rem);
+  --text-h3: clamp(1.15rem, 1.5vw + 0.6rem, 1.5rem);
+  --text-lead: clamp(1.05rem, 0.5vw + 0.9rem, 1.3rem);
+  --text-body: clamp(1rem, 0.2vw + 0.95rem, 1.0625rem);
+  --text-sm: 0.9375rem;
+  --text-caption: 0.875rem;
+  --leading-tight: 1.04;
+  --leading-snug: 1.16;
+  --leading-normal: 1.62;
+  --tracking-h1: -0.02em;
+  --tracking-h2: -0.015em;
+  --tracking-eyebrow: 0.16em;
+  --tracking-body: 0.005em;
+
+  /* --- Отступы, шкала 4px --- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+  --space-9: 48px;
+  --space-10: 64px;
+  --space-11: 80px;
+  --space-12: 96px;
+  --space-13: 128px;
+  --space-section: clamp(4rem, 7vw, 7.5rem);
+
+  /* --- Радиусы --- */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  /* --- Тени: тёплые, не серые --- */
+  --shadow-sm: 0 1px 2px rgba(52, 36, 20, 0.08), 0 2px 8px rgba(52, 36, 20, 0.06);
+  --shadow-md: 0 6px 18px rgba(52, 36, 20, 0.12), 0 2px 6px rgba(52, 36, 20, 0.08);
+  --shadow-lg: 0 22px 60px rgba(38, 25, 14, 0.22);
+
+  /* --- Движение --- */
+  --dur-fast: 140ms;
+  --dur-base: 240ms;
+  --dur-slow: 420ms;
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* --- Раскладка --- */
+  --container: 1320px;
+  --measure: 66ch;
+  --tap-min: 44px;
+  --header-h: 76px;
+}
